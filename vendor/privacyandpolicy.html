@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Book My Event &mdash; by bookmyevent.ae </title>
+    <link rel="shortcut icon" href="../assets/images/BME/favicon.png" type="image/x-icon">
+
+    <!-- ======= Google Font =======-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+    <!-- End Google Font-->
+
+    <!-- ======= Styles =======-->
+    <link href="../assets/vendors/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/vendors/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../assets/vendors/glightbox/glightbox.min.css" rel="stylesheet">
+    <link href="../assets/vendors/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="../assets/vendors/aos/aos.css" rel="stylesheet">
+    <!-- End Styles-->
+
+    <!-- ======= Theme Style =======-->
+    <link href="../assets/css/style.css" rel="stylesheet">
+    <!-- End Theme Style-->
+
+    <!-- ======= Apply theme =======-->
+    <script>
+        // Apply the theme as early as possible to avoid flicker
+        (function () {
+            const storedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-bs-theme', storedTheme);
+        })();
+    </script>
+    <style>
+        section.privecy {
+            font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+            color: #1f2937;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container.privecy {
+            max-width: 900px;
+
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        h1.privecy,
+        h2.privecy,
+        h3.privecy,
+        h4.privecy {
+            color: #111827;
+            margin-top: 1.5em;
+        }
+
+        h1.privecy {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 0.5em;
+            color: #2563eb;
+        }
+
+        p.privecy {
+            margin-bottom: 1em;
+        }
+
+        ul.privecy {
+            padding-left: 25px;
+            margin-bottom: 1em;
+        }
+
+        li.privecy {
+            margin-bottom: 8px;
+        }
+
+        a.privecy {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        a.privecy:hover {
+            text-decoration: underline;
+        }
+
+        strong.privecy {
+            color: #111827;
+        }
+
+        b.privecy {
+            color: #2563eb;
+        }
+
+        /* Section spacing and hierarchy */
+        h2.privecy {
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 4px;
+            margin-top: 40px;
+        }
+
+        h3.privecy {
+            margin-top: 25px;
+            font-size: 1.1rem;
+            color: #1e3a8a;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container.privecy {
+                padding: 20px;
+                margin: 20px;
+            }
+
+            h1.privecy {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <!-- ======= Site Wrap =======-->
+    <div class="site-wrap">
+
+
+        <!-- ======= Header =======-->
+        <header class="fbs__net-navbar navbar navbar-expand-lg dark" aria-label="bookmyevent.ae navbar">
+            <div class="container d-flex align-items-center justify-content-between">
+
+
+                <!-- Start Logo-->
+                <a class="navbar-brand w-auto" href="../index.html">
+                    <!-- If you use a text logo, uncomment this if it is commented-->
+                    <!-- Vertex-->
+
+                    <!-- If you plan to use an image logo, uncomment this if it is commented-->
+
+                    <!-- logo dark--><img class="logo dark img-fluid" src="../assets/images/BME/flogo.png"
+                        alt="bookmyevent.ae image placeholder">
+
+                    <!-- logo light--><img class="logo light img-fluid" src="assets/images/BME/flogo.png"
+                        alt="bookmyevent.ae image placeholder">
+
+                </a>
+                <!-- End Logo-->
+
+                <!-- Start offcanvas-->
+                <div class="offcanvas offcanvas-start w-75" id="fbs__net-navbars" tabindex="-1"
+                    aria-labelledby="fbs__net-navbarsLabel">
+
+
+                    <div class="offcanvas-header">
+                        <div class="offcanvas-header-logo">
+                            <!-- If you use a text logo, uncomment this if it is commented-->
+
+                            <!-- h5#fbs__net-navbarsLabel.offcanvas-title Vertex-->
+
+                            <!-- If you plan to use an image logo, uncomment this if it is commented-->
+                            <a class="logo-link" id="fbs__net-navbarsLabel" href="../index.html">
+
+
+                                <!-- logo dark--><img class="logo dark img-fluid" src="../assets/images/logo-dark.svg"
+                                    alt="bookmyevent.ae image placeholder">
+
+                                <!-- logo light--><img class="logo light img-fluid" src="../assets/images/logo-light.svg"
+                                    alt="bookmyevent.ae image placeholder"></a>
+
+                        </div>
+                        <button class="btn-close btn-close-black" type="button" data-bs-dismiss="offcanvas"
+                            aria-label="Close"></button>
+                    </div>
+
+                    <div class="offcanvas-body align-items-lg-center">
+
+
+                        <ul class="navbar-nav nav me-auto ps-lg-5 mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link scroll-link" aria-current="page"
+                                    href="../index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link scroll-link" href="../index.html#about">About</a></li>
+                            <!-- <li class="nav-item"><a class="nav-link scroll-link" href="#pricing">Pricing</a></li>
+              <li class="nav-item"><a class="nav-link scroll-link" href="#how-it-works">How It Works</a></li>
+              <li class="nav-item"><a class="nav-link scroll-link" href="#services">Services</a></li> -->
+
+
+                            <li class="nav-item"><a class="nav-link scroll-link" href="../index.html#contact">Contact</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+                <!-- End offcanvas-->
+
+                <div class="ms-auto w-auto">
+
+
+                    <div class="header-social d-flex align-items-center gap-1"><a class="btn btn-primary py-2"
+                            href="#">Get
+                            Started</a>
+
+                        <button class="fbs__net-navbar-toggler justify-content-center align-items-center ms-auto"
+                            data-bs-toggle="offcanvas" data-bs-target="#fbs__net-navbars"
+                            aria-controls="fbs__net-navbars" aria-label="Toggle navigation" aria-expanded="false">
+                            <svg class="fbs__net-icon-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="21" x2="3" y1="6" y2="6"></line>
+                                <line x1="15" x2="3" y1="12" y2="12"></line>
+                                <line x1="17" x2="3" y1="18" y2="18"></line>
+                            </svg>
+                            <svg class="fbs__net-icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 6 6 18"></path>
+                                <path d="m6 6 12 12"></path>
+                            </svg>
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+        </header>
+        <!-- End Header-->
+
+        <!-- ======= Main =======-->
+        <main>
+
+
+            <!-- ======= Stats =======-->
+            <section class="stats__v3 section">
+                <div class="container mt-4">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="d-flex flex-wrap content rounded-4" data-aos="fade-up" data-aos-delay="0">
+                                <div class="rounded-borders">
+                                    <div class="rounded-border-1"></div>
+                                    <div class="rounded-border-2"></div>
+                                    <div class="rounded-border-3"></div>
+                                </div>
+                                <div class="col-12  text-center" data-aos="fade-up" data-aos-delay="100">
+                                    <div class="stat-item">
+                                        <h3 class="fs-1 fw-bold"> Privacy &amp; Policy</h3>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- End Stats-->
+
+
+            <Section class="privecy">
+                <div class="container privecy">
+                    <p class="privecy"><b class="privecy">Last updated: November 12, 2025</b></p>
+                    <p class="privecy">
+                        This Privacy Policy describes Our policies and procedures on the
+                        collection, use and disclosure of Your information when You use the
+                        Service and tells You about Your privacy rights and how the law protects
+                        You.
+                    </p>
+                    <p class="privecy">
+                        We use Your Personal data to provide and improve the Service. By using
+                        the Service, You agree to the collection and use of information in
+                        accordance with this Privacy Policy. This Privacy Policy has been
+                        created with the help of the
+                        <a class="privecy" href="https://www.termsfeed.com/privacy-policy-generator/"
+                            target="_blank">Privacy Policy Generator</a>.
+                    </p>
+
+                    <h2 class="privecy">Interpretation and Definitions</h2>
+                    <h3 class="privecy">Interpretation</h3>
+                    <p class="privecy">
+                        The words whose initial letters are capitalized have meanings defined
+                        under the following conditions. The following definitions shall have the
+                        same meaning regardless of whether they appear in singular or in plural.
+                    </p>
+
+                    <h3 class="privecy">Definitions</h3>
+                    <p class="privecy">For the purposes of this Privacy Policy:</p>
+                    <ul class="privecy">
+                        <li class="privecy">
+                            <strong class="privecy">Account</strong> means a unique account created for You to
+                            access our Service or parts of our Service.
+                        </li>
+                        <li class="privecy">
+                            <strong class="privecy">Affiliate</strong> means an entity that controls, is
+                            controlled by, or is under common control with a party.
+                        </li>
+                        <li class="privecy">
+                            <strong class="privecy">Application</strong> refers to Book My Event - Vendor App, the
+                            software program provided by the Company.
+                        </li>
+                        <li class="privecy">
+                            <strong class="privecy">Company</strong> (referred to as "the Company", "We", "Us" or
+                            "Our") refers to Evanza Technologies Pvt Ltd, Pallath Tower, North
+                            Kalamassery, Kochi, Kerala 683104.
+                        </li>
+                        <li class="privecy"><strong class="privecy">Country</strong> refers to: Kerala, India.</li>
+                        <li class="privecy">
+                            <strong class="privecy">Device</strong> means any device that can access the Service
+                            such as a computer, a cell phone or a digital tablet.
+                        </li>
+                        <li class="privecy">
+                            <strong class="privecy">Personal Data</strong> is any information that relates to an
+                            identified or identifiable individual.
+                        </li>
+                        <li class="privecy"><strong class="privecy">Service</strong> refers to the Application.</li>
+                        <li class="privecy">
+                            <strong class="privecy">Service Provider</strong> means any natural or legal person
+                            who processes the data on behalf of the Company.
+                        </li>
+                        <li class="privecy">
+                            <strong class="privecy">Usage Data</strong> refers to data collected automatically,
+                            either generated by the use of the Service or from the Service
+                            infrastructure itself.
+                        </li>
+                        <li class="privecy">
+                            <strong class="privecy">You</strong> means the individual accessing or using the
+                            Service.
+                        </li>
+                    </ul>
+
+                    <h2 class="privecy">Collecting and Using Your Personal Data</h2>
+                    <h3 class="privecy">Types of Data Collected</h3>
+                    <h4 class="privecy">Personal Data</h4>
+                    <p class="privecy">
+                        While using Our Service, We may ask You to provide Us with certain
+                        personally identifiable information that can be used to contact or
+                        identify You. Personally identifiable information may include:
+                    </p>
+                    <ul class="privecy">
+                        <li class="privecy">Email address</li>
+                        <li class="privecy">Usage Data</li>
+                    </ul>
+
+                    <h4 class="privecy">Usage Data</h4>
+                    <p class="privecy">
+                        Usage Data is collected automatically when using the Service and may
+                        include IP address, browser details, and usage duration.
+                    </p>
+
+                    <h4 class="privecy">Information Collected while Using the Application</h4>
+                    <p class="privecy">
+                        We may collect your location (with permission) to provide features of
+                        Our Service.
+                    </p>
+
+                    <h3 class="privecy">Use of Your Personal Data</h3>
+                    <p class="privecy">The Company may use Personal Data for the following purposes:</p>
+                    <ul class="privecy">
+                        <li class="privecy">To provide and maintain our Service.</li>
+                        <li class="privecy">To manage Your Account and registration.</li>
+                        <li class="privecy">For performance of a contract.</li>
+                        <li class="privecy">
+                            To contact You by email, calls, or push notifications regarding
+                            updates or communications.
+                        </li>
+                        <li class="privecy">
+                            To provide You with news, offers, and general information about our
+                            services.
+                        </li>
+                        <li class="privecy">To manage Your requests and feedback.</li>
+                        <li class="privecy">
+                            For business transfers or analysis to improve our Service and
+                            experience.
+                        </li>
+                    </ul>
+
+                    <h3 class="privecy">Retention of Your Personal Data</h3>
+                    <p class="privecy">
+                        The Company will retain Your Personal Data only for as long as necessary
+                        for the purposes set out in this Privacy Policy.
+                    </p>
+
+                    <h3 class="privecy">Security of Your Personal Data</h3>
+                    <p class="privecy">
+                        We use commercially reasonable means to protect Your data but cannot
+                        guarantee its absolute security.
+                    </p>
+
+                    <h2 class="privecy">Children's Privacy</h2>
+                    <p class="privecy">
+                        Our Service does not address anyone under 13. If You are aware that Your
+                        child has provided us with personal data, please contact us.
+                    </p>
+
+                    <h2 class="privecy">Links to Other Websites</h2>
+                    <p class="privecy">
+                        Our Service may contain links to third-party sites. We are not
+                        responsible for their content or privacy practices.
+                    </p>
+
+                    <h2 class="privecy">Changes to this Privacy Policy</h2>
+                    <p class="privecy">
+                        We may update this Privacy Policy from time to time. Updates will be
+                        posted here with a new "Last updated" date.
+                    </p>
+
+                    <h2 class="privecy">Contact Us</h2>
+                    <p class="privecy">If you have any questions about this Privacy Policy, you can contact us:</p>
+                    <ul class="privecy">
+                        <li class="privecy"><b class="privecy">By email:</b> support@bookmyevent.ae</li>
+                        <li class="privecy"><b class="privecy">By phone:</b> +91 9744891000</li>
+                    </ul>
+
+                </div>
+            </Section>
+
+            <!-- ======= Footer =======-->
+            <footer class="footer pt-5 pb-5">
+                <div class="container">
+                    <div class="row justify-content-between mb-5 g-xl-5">
+                        <div class="col-md-4 mb-5 mb-lg-0">
+                            <h3 class="mb-3">About</h3>
+                            <p class="mb-4">Utilize our tools to develop your concepts and bring your vision to life.
+                                Once complete,
+                                effortlessly share your creations.</p>
+                        </div>
+                        <div class="col-md-7">
+                            <div class="row g-2">
+                                <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
+                                    <h3 class="mb-3">Useful links</h3>
+                                    <ul class="list-unstyled">
+                                        <li><a href="../index.html">Home</a></li>
+                                        <li><a href="../index.html#about">About Us</a></li>
+                                        <li><a href="../index.html#contact">Contact</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
+                                    <h3 class="mb-3">Others</h3>
+                                    <ul class="list-unstyled">
+                                        <li><a href="termsandconditions.html">Terms &amp; Conditions</a></li>
+                                        <li><a href="privacyandpolicy.html">Privacy Policy</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6 col-lg-4 mb-4 mb-lg-0 quick-contact">
+                                    <h3 class="mb-3">Contact</h3>
+                                    <!-- <p class="d-flex mb-3"><i class="bi bi-geo-alt-fill me-3"></i><span>123 Main Street
+                                            Apt 4B
+                                            Springfield, <br> IL 62701 United States</span></p> -->
+                                    <a class="d-flex mb-3" href="mailto:support@bookmyevent.ae"><i
+                                            class="bi bi-envelope-fill me-3"></i><span>support@bookmyevent.ae</span></a>
+                                    <a class="d-flex mb-3" href="tel://+919744891000"><i
+                                            class="bi bi-telephone-fill me-3"></i><span>+91 9744891000</span></a>
+                                    <a class="d-flex mb-3" href="https://bookmyevent.ae"><i
+                                            class="bi bi-globe me-3"></i><span>bookmyevent.ae</span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row credits pt-3">
+                        <div class="col-xl-8 text-center text-xl-start mb-3 mb-xl-0"> &copy;
+                            <script>document.write(new Date().getFullYear());</script> Book My Event.
+                            All rights reserved.
+                        </div>
+                        <div
+                            class="col-xl-4 justify-content-start justify-content-xl-end quick-links d-flex flex-column flex-xl-row text-center text-xl-start gap-1">
+                            Distributed by<a href="https://bookmyevent.ae" target="_blank">bookmyevent</a></div>
+                    </div>
+                </div>
+            </footer>
+            <!-- End Footer-->
+
+        </main>
+    </div>
+
+    <!-- ======= Back to Top =======-->
+    <button id="back-to-top"><i class="bi bi-arrow-up-short"></i></button>
+    <!-- End Back to top-->
+
+    <!-- ======= Javascripts =======-->
+    <script src="../assets/vendors/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="../assets/vendors/gsap/gsap.min.js"></script>
+    <script src="../assets/vendors/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="../assets/vendors/isotope/isotope.pkgd.min.js"></script>
+    <script src="../assets/vendors/glightbox/glightbox.min.js"></script>
+    <script src="../assets/vendors/swiper/swiper-bundle.min.js"></script>
+    <script src="../assets/vendors/aos/aos.js"></script>
+    <script src="../assets/vendors/purecounter/purecounter.js"></script>
+    <script src="../assets/js/custom.js"></script>
+    <script src="../assets/js/send_email.js"></script>
+    <!-- End JavaScripts-->
+</body>
+
+</html>
